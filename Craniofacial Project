@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Craniofacial Family Resources</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .card-img{display:block;margin:0 auto;height:260px;width:auto;border-radius:0.75rem;object-fit:cover}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:.75rem;padding:.75rem 1.25rem;background:#047857;color:#fff;text-decoration:none}
+    .btn:hover{background:#065f46}
+    .wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+  </style>
+</head>
+<body class="min-h-screen bg-white text-gray-900">
+
+<header class="sticky top-0 z-40 border-b bg-white/80 backdrop-blur">
+  <div class="wrap h-16 flex items-center justify-between">
+    <a href="#home" class="font-semibold text-lg">Craniofacial Family Resources</a>
+    <nav class="hidden md:flex items-center gap-6 text-sm">
+      <a href="#resources" class="hover:text-emerald-800">Resources</a>
+      <a href="#cleft" class="hover:text-emerald-800">Cleft Care</a>
+      <a href="#team" class="hover:text-emerald-800">Team</a>
+      <a href="#book" class="hover:text-emerald-800">Book</a>
+      <a href="#contact" class="hover:text-emerald-800">Contact</a>
+    </nav>
+    <a href="#book" class="btn">📖 My Beautiful Scar</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="py-16 sm:py-24 text-center bg-gradient-to-br from-emerald-50 via-white to-lime-50">
+  <div class="wrap">
+    <h1 class="text-4xl sm:text-6xl font-extrabold">Empowering families — support for craniofacial journeys</h1>
+    <p class="mt-4 text-lg text-gray-700">Clear, clinician-informed guidance, real family stories, and practical tools — all in one place.</p>
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+      <a href="#resources" class="btn">Explore resources</a>
+      <a href="#book" class="btn">📖 Read My Beautiful Scar</a>
+    </div>
+  </div>
+</section>
+
+<!-- Quick resources -->
+<section id="resources" class="py-12">
+  <div class="wrap">
+    <h2 class="text-3xl sm:text-4xl font-extrabold mb-6">Quick resources for families</h2>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="rounded-2xl border bg-white/80 p-6 shadow-sm">
+        <h3 class="font-semibold">Plagiocephaly (flat spots)</h3>
+        <ul class="mt-2 list-disc list-inside text-gray-700">
+          <li>Usually position-related; improve with repositioning and PT.</li>
+          <li>Helmet therapy may be used for moderate–severe cases.</li>
+          <li>No brain impact; surgery not needed.</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border bg-white/80 p-6 shadow-sm">
+        <h3 class="font-semibold">Craniosynostosis</h3>
+        <ul class="mt-2 list-disc list-inside text-gray-700">
+          <li>One or more skull sutures fuse too early → compensatory head growth.</li>
+          <li>Surgery often indicated; may be syndromic.</li>
+          <li>Options include endoscopic (≈ ≤6 months) and open surgery (≈ ≥6 months).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cleft overview & timeline (adapted from Duke Health) -->
+<section id="cleft" class="py-16 sm:py-24 bg-gray-50">
+  <div class="wrap">
+    <h2 class="text-3xl sm:text-4xl font-extrabold mb-6">Cleft lip & cleft palate — overview</h2>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="rounded-2xl border bg-white p-6 shadow-sm">
+        <h3 class="font-semibold">Care journey</h3>
+        <ul class="list-disc list-inside text-gray-700">
+          <li><strong>Prenatal & newborn:</strong> early team evaluation, feeding support, consideration of NAM (nasoalveolar molding).</li>
+          <li><strong>Team-based care:</strong> plastic/craniofacial surgery, orthodontics, ENT & audiology, speech therapy, social work.</li>
+          <li><strong>Follow-up:</strong> regular clinic visits to monitor growth, speech, hearing, and dental needs.</li>
+        </ul>
+        <p class="text-xs text-gray-500 mt-3">Adapted from Duke Health’s cleft overview.</p>
+      </div>
+      <div class="rounded-2xl border bg-white p-6 shadow-sm">
+        <h3 class="font-semibold">Treatment timeline</h3>
+        <ul class="list-disc list-inside text-gray-700">
+          <li><strong>1–4 months:</strong> NAM appliance.</li>
+          <li><strong>3–6 months:</strong> Cleft lip repair (cheiloplasty).</li>
+          <li><strong>10–14 months:</strong> Cleft palate repair (palatoplasty); consider ear tubes.</li>
+          <li><strong>1–2 years:</strong> Speech language assessment; routine dental care by age 2.</li>
+          <li><strong>4–6 years:</strong> Possible palate revision or pharyngoplasty.</li>
+          <li><strong>6–8 years:</strong> Primary orthodontics (e.g., expansion).</li>
+          <li><strong>7–10 years:</strong> Alveolar bone grafting when indicated.</li>
+          <li><strong>10–12 years:</strong> Secondary orthodontics (braces).</li>
+          <li><strong>17–19 years:</strong> Orthognathic (jaw) surgery and/or nasal surgery at skeletal maturity if needed.</li>
+        </ul>
+        <p class="text-xs text-gray-500 mt-3">Adapted from Duke Health’s cleft timeline.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section id="team" class="py-16 sm:py-24">
+  <div class="wrap">
+    <h2 class="text-3xl sm:text-4xl font-extrabold mb-8 text-center">Team</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border bg-white/80 p-6 shadow-sm text-center">
+        <img
+          src="https://www.med.unc.edu/surgery/plastic/wp-content/uploads/sites/773/2024/12/PLS-Delora-Mount.jpg"
+          alt="Delora Mount"
+          class="card-img mb-4" />
+        <h4 class="font-semibold">Delora Mount</h4>
+        <div class="text-sm text-gray-500">Clinical Professor, Craniofacial Plastic Surgeon (UNC)</div>
+      </div>
+
+      <div class="rounded-2xl border bg-white/80 p-6 shadow-sm text-center">
+        <img
+          src="https://www.dukehealth.org/sites/default/files/styles/doctor_profile/public/physician/jeffrey-r-marcus-md.jpg"
+          alt="Jeffrey Marcus"
+          class="card-img mb-4" />
+        <h4 class="font-semibold">Jeffrey Marcus</h4>
+        <div class="text-sm text-gray-500">Professor & Chief, Plastic, Maxillofacial & Oral Surgery (Duke)</div>
+      </div>
+
+      <div class="rounded-2xl border bg-white/80 p-6 shadow-sm text-center">
+        <!-- To add Dina’s real photo later: upload it to your site and change the src below -->
+        <img
+          src="https://placehold.co/480x320?text=Dina+Kaplan"
+          alt="Dina Kaplan"
+          class="card-img mb-4" />
+        <h4 class="font-semibold">Dina Kaplan</h4>
+        <div class="text-sm text-gray-500">Student Advocate (Brown University)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Book -->
+<section id="book" class="py-12">
+  <div class="wrap text-center">
+    <h2 class="text-3xl font-extrabold mb-3">My Beautiful Scar — Full Book</h2>
+    <p class="text-gray-700 mb-6">A children’s book to help families prepare for craniofacial surgery.</p>
+
+    <!-- After you upload your PDF, change the two href/src values below to the correct path (e.g., MyBeautifulScar.pdf) -->
+    <div class="flex flex-wrap justify-center gap-3 mb-6">
+      <a class="btn" href="MyBeautifulScar.pdf" target="_blank">📖 View PDF</a>
+      <a class="btn" href="MyBeautifulScar.pdf" download="My_Beautiful_Scar.pdf">⬇️ Download PDF</a>
+    </div>
+    <iframe src="MyBeautifulScar.pdf" title="My Beautiful Scar" style="width:100%; height:75vh; border:0;"></iframe>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-16 sm:py-24">
+  <div class="wrap text-center">
+    <h2 class="text-3xl sm:text-4xl font-extrabold mb-8">Contact</h2>
+    <p class="text-gray-700">Email: hello@craniofamily.org</p>
+    <p class="text-gray-700">Phone: +1 (555) 123-4567</p>
+  </div>
+</section>
+
+<footer class="border-t py-10 text-center text-sm text-gray-500">
+  © <script>document.write(new Date().getFullYear())</script> Craniofacial Family Resources. All rights reserved.
+</footer>
+
+</body>
+</html>
